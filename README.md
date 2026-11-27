@@ -4,12 +4,28 @@ Computer Engineering student at the **University of Brasília (UnB)**, focused o
 
 🎯 Looking for **internship or junior roles** in AI, Data & AI, and AI Engineering.
 
-## 🛠️ Tech stack
+## 💻 Tech stack
 
-**Languages:** Python · JavaScript · SQL · C++ · HTML/CSS<br>
-**AI & data:** OpenAI API · Pydantic<br>
-**Web:** React · FastAPI (learning)<br>
-**Tools:** Git · GitHub
+- **Languages:**
+  ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+  ![SQL](https://img.shields.io/badge/SQL-4479A1)
+  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
+
+- **AI:**
+  ![OpenAI](https://img.shields.io/badge/OpenAI-412991)
+  ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+
+- **Frameworks & Libraries:**
+  ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+  ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+
+- **Tools:**
+  ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+  ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## 🚀 Projects
 
