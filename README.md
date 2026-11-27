@@ -1,4 +1,4 @@
-# Hi, I'm Augusto 👋
+## 👋 About me
 
 Computer Engineering student at the **University of Brasília (UnB)**, focused on **AI engineering**: building LLM-powered systems that are reliable enough for production, with validated outputs, failure handling, and evaluation backed by numbers instead of guesswork.
 
